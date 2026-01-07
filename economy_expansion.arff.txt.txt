@@ -1,0 +1,12 @@
+@relation EconomyDecision
+
+@attribute Economy {Good,Bad}
+@attribute Decision {Expand,NoExpand}
+
+@data
+Good,Expand
+Good,Expand
+Good,Expand
+Bad,NoExpand
+Bad,NoExpand
+Bad,NoExpand
