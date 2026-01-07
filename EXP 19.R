@@ -1,0 +1,1 @@
+boxplot(mpg ~ factor(cyl), data=mtcars)

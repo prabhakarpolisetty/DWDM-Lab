@@ -1,0 +1,5 @@
+library(boot); data("water")
+plot(water$hardness,water$mortality)
+m=lm(mortality~hardness,data=water)
+abline(m)
+predict(m,data.frame(hardness=88))

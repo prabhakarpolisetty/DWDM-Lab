@@ -1,0 +1,1 @@
+matplot(mtcars[,c("mpg","qsec")],type="l")
